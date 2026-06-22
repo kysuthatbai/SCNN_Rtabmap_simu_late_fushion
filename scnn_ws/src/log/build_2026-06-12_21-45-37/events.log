@@ -1,0 +1,53 @@
+[0.000000] (-) TimerEvent: {}
+[0.000503] (scnn_loop_closure) JobQueued: {'identifier': 'scnn_loop_closure', 'dependencies': OrderedDict()}
+[0.000617] (scnn_loop_closure) JobStarted: {'identifier': 'scnn_loop_closure'}
+[0.099815] (-) TimerEvent: {}
+[0.200067] (-) TimerEvent: {}
+[0.300278] (-) TimerEvent: {}
+[0.400534] (-) TimerEvent: {}
+[0.412638] (scnn_loop_closure) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/sonvu/scnn_ws/src/build/scnn_loop_closure/build', '--no-deps', 'symlink_data'], 'cwd': '/home/sonvu/scnn_ws/src/build/scnn_loop_closure', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'sonvu', 'LC_TIME': 'vi_VN', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/sonvu', 'OLDPWD': '/home/sonvu', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'vi_VN', 'SYSTEMD_EXEC_PID': '1771', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/sonvu/scnn_ws/src/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'sonvu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sonvu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/sonvu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/sonvu-Thin-15-B13UC:@/tmp/.ICE-unix/1742,unix/sonvu-Thin-15-B13UC:/tmp/.ICE-unix/1742', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'vi_VN', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/ac181f3c_09a5_4e20_90d1_fd84905cda08', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'vi_VN', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.12RWQ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.97', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sonvu/scnn_ws/src/install/scnn_loop_closure:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'vi_VN', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'vi_VN', 'LC_IDENTIFICATION': 'vi_VN', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sonvu/scnn_ws/src/build/scnn_loop_closure', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sonvu/scnn_ws/src/build/scnn_loop_closure/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sonvu/scnn_ws/src/install/scnn_loop_closure/lib/python3.10/site-packages:/home/sonvu/scnn_ws/src/build/scnn_loop_closure:/home/sonvu/scnn_ws/src/install/scnn_loop_closure/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'vi_VN', 'LC_PAPER': 'vi_VN', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.500663] (-) TimerEvent: {}
+[0.583330] (scnn_loop_closure) StdoutLine: {'line': b'running develop\n'}
+[0.600738] (-) TimerEvent: {}
+[0.685024] (scnn_loop_closure) StdoutLine: {'line': b'running egg_info\n'}
+[0.685251] (scnn_loop_closure) StdoutLine: {'line': b'creating scnn_loop_closure.egg-info\n'}
+[0.685340] (scnn_loop_closure) StdoutLine: {'line': b'writing scnn_loop_closure.egg-info/PKG-INFO\n'}
+[0.685420] (scnn_loop_closure) StdoutLine: {'line': b'writing dependency_links to scnn_loop_closure.egg-info/dependency_links.txt\n'}
+[0.685497] (scnn_loop_closure) StdoutLine: {'line': b'writing entry points to scnn_loop_closure.egg-info/entry_points.txt\n'}
+[0.685611] (scnn_loop_closure) StdoutLine: {'line': b'writing requirements to scnn_loop_closure.egg-info/requires.txt\n'}
+[0.685685] (scnn_loop_closure) StdoutLine: {'line': b'writing top-level names to scnn_loop_closure.egg-info/top_level.txt\n'}
+[0.685755] (scnn_loop_closure) StdoutLine: {'line': b"writing manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'\n"}
+[0.686447] (scnn_loop_closure) StdoutLine: {'line': b"reading manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'\n"}
+[0.686735] (scnn_loop_closure) StdoutLine: {'line': b"writing manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'\n"}
+[0.687637] (scnn_loop_closure) StdoutLine: {'line': b'running build_ext\n'}
+[0.687770] (scnn_loop_closure) StdoutLine: {'line': b'Creating /home/sonvu/scnn_ws/src/install/scnn_loop_closure/lib/python3.10/site-packages/scnn-loop-closure.egg-link (link to .)\n'}
+[0.688130] (scnn_loop_closure) StdoutLine: {'line': b'\n'}
+[0.688254] (scnn_loop_closure) StdoutLine: {'line': b'Installed /home/sonvu/scnn_ws/src/build/scnn_loop_closure\n'}
+[0.688333] (scnn_loop_closure) StdoutLine: {'line': b'running symlink_data\n'}
+[0.688409] (scnn_loop_closure) StdoutLine: {'line': b'creating /home/sonvu/scnn_ws/src/install/scnn_loop_closure/share/ament_index\n'}
+[0.688483] (scnn_loop_closure) StdoutLine: {'line': b'creating /home/sonvu/scnn_ws/src/install/scnn_loop_closure/share/ament_index/resource_index\n'}
+[0.688559] (scnn_loop_closure) StdoutLine: {'line': b'creating /home/sonvu/scnn_ws/src/install/scnn_loop_closure/share/ament_index/resource_index/packages\n'}
+[0.688657] (scnn_loop_closure) StdoutLine: {'line': b'symbolically linking /home/sonvu/scnn_ws/src/build/scnn_loop_closure/resource/scnn_loop_closure -> /home/sonvu/scnn_ws/src/install/scnn_loop_closure/share/ament_index/resource_index/packages\n'}
+[0.688769] (scnn_loop_closure) StdoutLine: {'line': b'symbolically linking /home/sonvu/scnn_ws/src/build/scnn_loop_closure/package.xml -> /home/sonvu/scnn_ws/src/install/scnn_loop_closure/share/scnn_loop_closure\n'}
+[0.691151] (scnn_loop_closure) StdoutLine: {'line': b'running develop\n'}
+[0.700841] (-) TimerEvent: {}
+[0.788836] (scnn_loop_closure) StdoutLine: {'line': b'running egg_info\n'}
+[0.789130] (scnn_loop_closure) StdoutLine: {'line': b'writing scnn_loop_closure.egg-info/PKG-INFO\n'}
+[0.789257] (scnn_loop_closure) StdoutLine: {'line': b'writing dependency_links to scnn_loop_closure.egg-info/dependency_links.txt\n'}
+[0.789349] (scnn_loop_closure) StdoutLine: {'line': b'writing entry points to scnn_loop_closure.egg-info/entry_points.txt\n'}
+[0.789421] (scnn_loop_closure) StdoutLine: {'line': b'writing requirements to scnn_loop_closure.egg-info/requires.txt\n'}
+[0.789490] (scnn_loop_closure) StdoutLine: {'line': b'writing top-level names to scnn_loop_closure.egg-info/top_level.txt\n'}
+[0.789727] (scnn_loop_closure) StdoutLine: {'line': b"reading manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'\n"}
+[0.789969] (scnn_loop_closure) StdoutLine: {'line': b"writing manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'\n"}
+[0.790103] (scnn_loop_closure) StdoutLine: {'line': b'running build_ext\n'}
+[0.790251] (scnn_loop_closure) StdoutLine: {'line': b'Creating /home/sonvu/scnn_ws/src/install/scnn_loop_closure/lib/python3.10/site-packages/scnn-loop-closure.egg-link (link to .)\n'}
+[0.790617] (scnn_loop_closure) StdoutLine: {'line': b'Installing extractor_node script to /home/sonvu/scnn_ws/src/install/scnn_loop_closure/lib/scnn_loop_closure\n'}
+[0.790759] (scnn_loop_closure) StdoutLine: {'line': b'\n'}
+[0.790835] (scnn_loop_closure) StdoutLine: {'line': b'Installed /home/sonvu/scnn_ws/src/build/scnn_loop_closure\n'}
+[0.790931] (scnn_loop_closure) StdoutLine: {'line': b'running symlink_data\n'}
+[0.791027] (scnn_loop_closure) StdoutLine: {'line': b'creating /home/sonvu/scnn_ws/src/install/scnn_loop_closure/share/scnn_loop_closure/launch\n'}
+[0.791095] (scnn_loop_closure) StdoutLine: {'line': b'symbolically linking /home/sonvu/scnn_ws/src/build/scnn_loop_closure/launch/scnn_rtabmap.launch.py -> /home/sonvu/scnn_ws/src/install/scnn_loop_closure/share/scnn_loop_closure/launch\n'}
+[0.800979] (-) TimerEvent: {}
+[0.810196] (scnn_loop_closure) CommandEnded: {'returncode': 0}
+[0.821072] (scnn_loop_closure) JobEnded: {'identifier': 'scnn_loop_closure', 'rc': 0}
+[0.821440] (-) EventReactorShutdown: {}

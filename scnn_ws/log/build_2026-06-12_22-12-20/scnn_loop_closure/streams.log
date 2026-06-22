@@ -1,0 +1,31 @@
+[0.409s] Invoking command in '/home/sonvu/scnn_ws/build/scnn_loop_closure': PYTHONPATH=/home/sonvu/scnn_ws/build/scnn_loop_closure/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sonvu/scnn_ws/install/scnn_loop_closure/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sonvu/scnn_ws/build/scnn_loop_closure/build --no-deps symlink_data
+[0.575s] running develop
+[0.672s] running egg_info
+[0.672s] writing scnn_loop_closure.egg-info/PKG-INFO
+[0.673s] writing dependency_links to scnn_loop_closure.egg-info/dependency_links.txt
+[0.673s] writing entry points to scnn_loop_closure.egg-info/entry_points.txt
+[0.673s] writing requirements to scnn_loop_closure.egg-info/requires.txt
+[0.673s] writing top-level names to scnn_loop_closure.egg-info/top_level.txt
+[0.674s] reading manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'
+[0.675s] writing manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'
+[0.675s] running build_ext
+[0.676s] Creating /home/sonvu/scnn_ws/install/scnn_loop_closure/lib/python3.10/site-packages/scnn-loop-closure.egg-link (link to .)
+[0.676s] 
+[0.676s] Installed /home/sonvu/scnn_ws/build/scnn_loop_closure
+[0.676s] running symlink_data
+[0.684s] running develop
+[0.779s] running egg_info
+[0.779s] writing scnn_loop_closure.egg-info/PKG-INFO
+[0.779s] writing dependency_links to scnn_loop_closure.egg-info/dependency_links.txt
+[0.779s] writing entry points to scnn_loop_closure.egg-info/entry_points.txt
+[0.779s] writing requirements to scnn_loop_closure.egg-info/requires.txt
+[0.779s] writing top-level names to scnn_loop_closure.egg-info/top_level.txt
+[0.780s] reading manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'
+[0.780s] writing manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'
+[0.780s] running build_ext
+[0.780s] Creating /home/sonvu/scnn_ws/install/scnn_loop_closure/lib/python3.10/site-packages/scnn-loop-closure.egg-link (link to .)
+[0.781s] Installing extractor_node script to /home/sonvu/scnn_ws/install/scnn_loop_closure/lib/scnn_loop_closure
+[0.781s] 
+[0.781s] Installed /home/sonvu/scnn_ws/build/scnn_loop_closure
+[0.781s] running symlink_data
+[0.797s] Invoked command in '/home/sonvu/scnn_ws/build/scnn_loop_closure' returned '0': PYTHONPATH=/home/sonvu/scnn_ws/build/scnn_loop_closure/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sonvu/scnn_ws/install/scnn_loop_closure/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sonvu/scnn_ws/build/scnn_loop_closure/build --no-deps symlink_data

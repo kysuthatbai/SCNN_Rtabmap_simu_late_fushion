@@ -1,0 +1,38 @@
+running develop
+running egg_info
+creating scnn_loop_closure.egg-info
+writing scnn_loop_closure.egg-info/PKG-INFO
+writing dependency_links to scnn_loop_closure.egg-info/dependency_links.txt
+writing entry points to scnn_loop_closure.egg-info/entry_points.txt
+writing requirements to scnn_loop_closure.egg-info/requires.txt
+writing top-level names to scnn_loop_closure.egg-info/top_level.txt
+writing manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'
+reading manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'
+writing manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/sonvu/scnn_ws/install/scnn_loop_closure/lib/python3.10/site-packages/scnn-loop-closure.egg-link (link to .)
+
+Installed /home/sonvu/scnn_ws/build/scnn_loop_closure
+running symlink_data
+creating /home/sonvu/scnn_ws/install/scnn_loop_closure/share/ament_index
+creating /home/sonvu/scnn_ws/install/scnn_loop_closure/share/ament_index/resource_index
+creating /home/sonvu/scnn_ws/install/scnn_loop_closure/share/ament_index/resource_index/packages
+symbolically linking /home/sonvu/scnn_ws/build/scnn_loop_closure/resource/scnn_loop_closure -> /home/sonvu/scnn_ws/install/scnn_loop_closure/share/ament_index/resource_index/packages
+symbolically linking /home/sonvu/scnn_ws/build/scnn_loop_closure/package.xml -> /home/sonvu/scnn_ws/install/scnn_loop_closure/share/scnn_loop_closure
+running develop
+running egg_info
+writing scnn_loop_closure.egg-info/PKG-INFO
+writing dependency_links to scnn_loop_closure.egg-info/dependency_links.txt
+writing entry points to scnn_loop_closure.egg-info/entry_points.txt
+writing requirements to scnn_loop_closure.egg-info/requires.txt
+writing top-level names to scnn_loop_closure.egg-info/top_level.txt
+reading manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'
+writing manifest file 'scnn_loop_closure.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/sonvu/scnn_ws/install/scnn_loop_closure/lib/python3.10/site-packages/scnn-loop-closure.egg-link (link to .)
+Installing extractor_node script to /home/sonvu/scnn_ws/install/scnn_loop_closure/lib/scnn_loop_closure
+
+Installed /home/sonvu/scnn_ws/build/scnn_loop_closure
+running symlink_data
+creating /home/sonvu/scnn_ws/install/scnn_loop_closure/share/scnn_loop_closure/launch
+symbolically linking /home/sonvu/scnn_ws/build/scnn_loop_closure/launch/scnn_rtabmap.launch.py -> /home/sonvu/scnn_ws/install/scnn_loop_closure/share/scnn_loop_closure/launch

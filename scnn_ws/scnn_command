@@ -1,0 +1,10 @@
+source /opt/ros/humble/setup.bash
+cd ~/scnn_ws
+source install/setup.bash
+ros2 launch turtlebot4_ignition_bringup turtlebot4_ignition.launch.py
+
+
+source /opt/ros/humble/setup.bash
+cd ~/scnn_ws
+source install/setup.bash
+ros2 launch scnn_loop_closure scnn_rtabmap.launch.py

@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+launch/scnn_rtabmap.launch.py
+resource/scnn_loop_closure
+scnn_loop_closure/__init__.py
+scnn_loop_closure/scnn_feature_extractor.py
+scnn_loop_closure.egg-info/PKG-INFO
+scnn_loop_closure.egg-info/SOURCES.txt
+scnn_loop_closure.egg-info/dependency_links.txt
+scnn_loop_closure.egg-info/entry_points.txt
+scnn_loop_closure.egg-info/requires.txt
+scnn_loop_closure.egg-info/top_level.txt
+scnn_loop_closure.egg-info/zip-safe
